@@ -1,0 +1,1922 @@
+[
+  {
+    "name": "Emperado Brown Granite",
+    "category": "Granite",
+    "size": "Size to be confirmed",
+    "image": "assets/products/granites/12_Emperado_Brown_Granite_website.jpg",
+    "catalogueNumber": "12"
+  },
+  {
+    "name": "Black Galaxy Granite",
+    "category": "Granite",
+    "size": "Size to be confirmed",
+    "image": "assets/products/granites/19_Black_Galaxy_Granite_website.jpg",
+    "catalogueNumber": "19"
+  },
+  {
+    "name": "Gitatta Gold Granite",
+    "category": "Granite",
+    "size": "Size to be confirmed",
+    "image": "assets/products/granites/20_Gitatta_Gold_Granite_website.jpg",
+    "catalogueNumber": "20"
+  },
+  {
+    "name": "Grey Speckled Granite",
+    "category": "Granite",
+    "size": "Size to be confirmed",
+    "image": "assets/products/granites/23_Grey_Speckled_Granite_website.jpg",
+    "catalogueNumber": "23"
+  },
+  {
+    "name": "Green Natural Marble",
+    "category": "Marble",
+    "size": "Size to be confirmed",
+    "image": "assets/products/marbles/07_Green_Natural_Marble_website.jpg",
+    "catalogueNumber": "07"
+  },
+  {
+    "name": "Black Silver Vein Marble",
+    "category": "Marble",
+    "size": "Size to be confirmed",
+    "image": "assets/products/marbles/08_Black_Silver_Vein_Marble_website.jpg",
+    "catalogueNumber": "08"
+  },
+  {
+    "name": "Softel Marble",
+    "category": "Marble",
+    "size": "Size to be confirmed",
+    "image": "assets/products/marbles/09_Softel_Marble_website.jpg",
+    "catalogueNumber": "09"
+  },
+  {
+    "name": "Beige Cloud Marble",
+    "category": "Marble",
+    "size": "Size to be confirmed",
+    "image": "assets/products/marbles/11_Beige_Cloud_Marble_website.jpg",
+    "catalogueNumber": "11"
+  },
+  {
+    "name": "Emperado Brown Marble",
+    "category": "Marble",
+    "size": "Size to be confirmed",
+    "image": "assets/products/marbles/21_Emperado_Brown_Marble_website.jpg",
+    "catalogueNumber": "21"
+  },
+  {
+    "name": "Nigerian Tile — Page 16, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "25 × 50 cm",
+    "image": "assets/products/nigerian-tiles/25x50/Page_16_Tile_001.jpg",
+    "catalogueNumber": "Page 16 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 16, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "25 × 50 cm",
+    "image": "assets/products/nigerian-tiles/25x50/Page_16_Tile_002.jpg",
+    "catalogueNumber": "Page 16 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 16, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "25 × 50 cm",
+    "image": "assets/products/nigerian-tiles/25x50/Page_16_Tile_003.jpg",
+    "catalogueNumber": "Page 16 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 16, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "25 × 50 cm",
+    "image": "assets/products/nigerian-tiles/25x50/Page_16_Tile_004.jpg",
+    "catalogueNumber": "Page 16 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_001.jpg",
+    "catalogueNumber": "Page 12 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_002.jpg",
+    "catalogueNumber": "Page 12 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_003.jpg",
+    "catalogueNumber": "Page 12 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_004.jpg",
+    "catalogueNumber": "Page 12 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_005.jpg",
+    "catalogueNumber": "Page 12 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 006",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_006.jpg",
+    "catalogueNumber": "Page 12 · Tile 006"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_007.jpg",
+    "catalogueNumber": "Page 12 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 008",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_008.jpg",
+    "catalogueNumber": "Page 12 · Tile 008"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 009",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_009.jpg",
+    "catalogueNumber": "Page 12 · Tile 009"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 011",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_011.jpg",
+    "catalogueNumber": "Page 12 · Tile 011"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 012",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_012.jpg",
+    "catalogueNumber": "Page 12 · Tile 012"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 013",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_013.jpg",
+    "catalogueNumber": "Page 12 · Tile 013"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 014",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_014.jpg",
+    "catalogueNumber": "Page 12 · Tile 014"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 015",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_015.jpg",
+    "catalogueNumber": "Page 12 · Tile 015"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 016",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_016.jpg",
+    "catalogueNumber": "Page 12 · Tile 016"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 018",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_018.jpg",
+    "catalogueNumber": "Page 12 · Tile 018"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 019",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_019.jpg",
+    "catalogueNumber": "Page 12 · Tile 019"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 020",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_020.jpg",
+    "catalogueNumber": "Page 12 · Tile 020"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 021",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_021.jpg",
+    "catalogueNumber": "Page 12 · Tile 021"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 023",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_023.jpg",
+    "catalogueNumber": "Page 12 · Tile 023"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 024",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_024.jpg",
+    "catalogueNumber": "Page 12 · Tile 024"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 025",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_025.jpg",
+    "catalogueNumber": "Page 12 · Tile 025"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 028",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_028.jpg",
+    "catalogueNumber": "Page 12 · Tile 028"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 032",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_032.jpg",
+    "catalogueNumber": "Page 12 · Tile 032"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 033",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_033.jpg",
+    "catalogueNumber": "Page 12 · Tile 033"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 034",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_034.jpg",
+    "catalogueNumber": "Page 12 · Tile 034"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 036",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_036.jpg",
+    "catalogueNumber": "Page 12 · Tile 036"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 037",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_037.jpg",
+    "catalogueNumber": "Page 12 · Tile 037"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 038",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_038.jpg",
+    "catalogueNumber": "Page 12 · Tile 038"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 039",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_039.jpg",
+    "catalogueNumber": "Page 12 · Tile 039"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 040",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_040.jpg",
+    "catalogueNumber": "Page 12 · Tile 040"
+  },
+  {
+    "name": "Nigerian Tile — Page 12, Tile 046",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_12_Tile_046.jpg",
+    "catalogueNumber": "Page 12 · Tile 046"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_001.jpg",
+    "catalogueNumber": "Page 13 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_002.jpg",
+    "catalogueNumber": "Page 13 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 009",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_009.jpg",
+    "catalogueNumber": "Page 13 · Tile 009"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 010",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_010.jpg",
+    "catalogueNumber": "Page 13 · Tile 010"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 011",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_011.jpg",
+    "catalogueNumber": "Page 13 · Tile 011"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 012",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_012.jpg",
+    "catalogueNumber": "Page 13 · Tile 012"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 013",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_013.jpg",
+    "catalogueNumber": "Page 13 · Tile 013"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 014",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_014.jpg",
+    "catalogueNumber": "Page 13 · Tile 014"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 015",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_015.jpg",
+    "catalogueNumber": "Page 13 · Tile 015"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 016",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_016.jpg",
+    "catalogueNumber": "Page 13 · Tile 016"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 017",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_017.jpg",
+    "catalogueNumber": "Page 13 · Tile 017"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 019",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_019.jpg",
+    "catalogueNumber": "Page 13 · Tile 019"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 021",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_021.jpg",
+    "catalogueNumber": "Page 13 · Tile 021"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 022",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_022.jpg",
+    "catalogueNumber": "Page 13 · Tile 022"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 023",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_023.jpg",
+    "catalogueNumber": "Page 13 · Tile 023"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 025",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_025.jpg",
+    "catalogueNumber": "Page 13 · Tile 025"
+  },
+  {
+    "name": "Nigerian Tile — Page 13, Tile 026",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_13_Tile_026.jpg",
+    "catalogueNumber": "Page 13 · Tile 026"
+  },
+  {
+    "name": "Nigerian Tile — Page 14, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_14_Tile_001.jpg",
+    "catalogueNumber": "Page 14 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 14, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_14_Tile_002.jpg",
+    "catalogueNumber": "Page 14 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 14, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "30 × 60 cm",
+    "image": "assets/products/nigerian-tiles/30x60/Page_14_Tile_004.jpg",
+    "catalogueNumber": "Page 14 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_001.jpg",
+    "catalogueNumber": "Page 9 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_002.jpg",
+    "catalogueNumber": "Page 9 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_003.jpg",
+    "catalogueNumber": "Page 9 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_004.jpg",
+    "catalogueNumber": "Page 9 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_005.jpg",
+    "catalogueNumber": "Page 9 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 006",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_006.jpg",
+    "catalogueNumber": "Page 9 · Tile 006"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_007.jpg",
+    "catalogueNumber": "Page 9 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 009",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_009.jpg",
+    "catalogueNumber": "Page 9 · Tile 009"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 010",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_010.jpg",
+    "catalogueNumber": "Page 9 · Tile 010"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 011",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_011.jpg",
+    "catalogueNumber": "Page 9 · Tile 011"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 012",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_012.jpg",
+    "catalogueNumber": "Page 9 · Tile 012"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 018",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_018.jpg",
+    "catalogueNumber": "Page 9 · Tile 018"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 022",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_022.jpg",
+    "catalogueNumber": "Page 9 · Tile 022"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 028",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_028.jpg",
+    "catalogueNumber": "Page 9 · Tile 028"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 029",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_029.jpg",
+    "catalogueNumber": "Page 9 · Tile 029"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 031",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_031.jpg",
+    "catalogueNumber": "Page 9 · Tile 031"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 032",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_032.jpg",
+    "catalogueNumber": "Page 9 · Tile 032"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 036",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_036.jpg",
+    "catalogueNumber": "Page 9 · Tile 036"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 044",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_044.jpg",
+    "catalogueNumber": "Page 9 · Tile 044"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 047",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_047.jpg",
+    "catalogueNumber": "Page 9 · Tile 047"
+  },
+  {
+    "name": "Nigerian Tile — Page 9, Tile 048",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_09_Tile_048.jpg",
+    "catalogueNumber": "Page 9 · Tile 048"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_001.jpg",
+    "catalogueNumber": "Page 10 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_002.jpg",
+    "catalogueNumber": "Page 10 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_003.jpg",
+    "catalogueNumber": "Page 10 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_004.jpg",
+    "catalogueNumber": "Page 10 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_005.jpg",
+    "catalogueNumber": "Page 10 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_007.jpg",
+    "catalogueNumber": "Page 10 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 009",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_009.jpg",
+    "catalogueNumber": "Page 10 · Tile 009"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 010",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_010.jpg",
+    "catalogueNumber": "Page 10 · Tile 010"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 011",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_011.jpg",
+    "catalogueNumber": "Page 10 · Tile 011"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 012",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_012.jpg",
+    "catalogueNumber": "Page 10 · Tile 012"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 013",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_013.jpg",
+    "catalogueNumber": "Page 10 · Tile 013"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 014",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_014.jpg",
+    "catalogueNumber": "Page 10 · Tile 014"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 015",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_015.jpg",
+    "catalogueNumber": "Page 10 · Tile 015"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 016",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_016.jpg",
+    "catalogueNumber": "Page 10 · Tile 016"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 020",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_020.jpg",
+    "catalogueNumber": "Page 10 · Tile 020"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 021",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_021.jpg",
+    "catalogueNumber": "Page 10 · Tile 021"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 029",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_029.jpg",
+    "catalogueNumber": "Page 10 · Tile 029"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 031",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_031.jpg",
+    "catalogueNumber": "Page 10 · Tile 031"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 034",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_034.jpg",
+    "catalogueNumber": "Page 10 · Tile 034"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 036",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_036.jpg",
+    "catalogueNumber": "Page 10 · Tile 036"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 037",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_037.jpg",
+    "catalogueNumber": "Page 10 · Tile 037"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 038",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_038.jpg",
+    "catalogueNumber": "Page 10 · Tile 038"
+  },
+  {
+    "name": "Nigerian Tile — Page 10, Tile 039",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_10_Tile_039.jpg",
+    "catalogueNumber": "Page 10 · Tile 039"
+  },
+  {
+    "name": "Nigerian Tile — Page 11, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_11_Tile_001.jpg",
+    "catalogueNumber": "Page 11 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 11, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_11_Tile_002.jpg",
+    "catalogueNumber": "Page 11 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 11, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_11_Tile_003.jpg",
+    "catalogueNumber": "Page 11 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 11, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_11_Tile_004.jpg",
+    "catalogueNumber": "Page 11 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 11, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_11_Tile_005.jpg",
+    "catalogueNumber": "Page 11 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 11, Tile 006",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_11_Tile_006.jpg",
+    "catalogueNumber": "Page 11 · Tile 006"
+  },
+  {
+    "name": "Nigerian Tile — Page 11, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_11_Tile_007.jpg",
+    "catalogueNumber": "Page 11 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 11, Tile 008",
+    "category": "Nigerian Tiles",
+    "size": "40 × 40 cm",
+    "image": "assets/products/nigerian-tiles/40x40/Page_11_Tile_008.jpg",
+    "catalogueNumber": "Page 11 · Tile 008"
+  },
+  {
+    "name": "Blue Wave",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/05_Blue_Wave_website.jpg"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_002.jpg",
+    "catalogueNumber": "Page 2 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_003.jpg",
+    "catalogueNumber": "Page 2 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_004.jpg",
+    "catalogueNumber": "Page 2 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_005.jpg",
+    "catalogueNumber": "Page 2 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 006",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_006.jpg",
+    "catalogueNumber": "Page 2 · Tile 006"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_007.jpg",
+    "catalogueNumber": "Page 2 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 012",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_012.jpg",
+    "catalogueNumber": "Page 2 · Tile 012"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 013",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_013.jpg",
+    "catalogueNumber": "Page 2 · Tile 013"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 014",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_014.jpg",
+    "catalogueNumber": "Page 2 · Tile 014"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 016",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_016.jpg",
+    "catalogueNumber": "Page 2 · Tile 016"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 017",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_017.jpg",
+    "catalogueNumber": "Page 2 · Tile 017"
+  },
+  {
+    "name": "Nigerian Tile — Page 2, Tile 018",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_02_Tile_018.jpg",
+    "catalogueNumber": "Page 2 · Tile 018"
+  },
+  {
+    "name": "Nigerian Tile — Page 3, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_03_Tile_001.jpg",
+    "catalogueNumber": "Page 3 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 3, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_03_Tile_002.jpg",
+    "catalogueNumber": "Page 3 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 3, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/nigerian-tiles/60x120/Page_03_Tile_003.jpg",
+    "catalogueNumber": "Page 3 · Tile 003"
+  },
+  {
+    "name": "Terrazzo Tile",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/14_Terrazzo_Tile_website.jpg"
+  },
+  {
+    "name": "Woodcrest 60 60 cm",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/17_Woodcrest_60_60_cm_website.jpg"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_001.jpg",
+    "catalogueNumber": "Page 4 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_002.jpg",
+    "catalogueNumber": "Page 4 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_003.jpg",
+    "catalogueNumber": "Page 4 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_004.jpg",
+    "catalogueNumber": "Page 4 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_005.jpg",
+    "catalogueNumber": "Page 4 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 006",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_006.jpg",
+    "catalogueNumber": "Page 4 · Tile 006"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_007.jpg",
+    "catalogueNumber": "Page 4 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 008",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_008.jpg",
+    "catalogueNumber": "Page 4 · Tile 008"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 009",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_009.jpg",
+    "catalogueNumber": "Page 4 · Tile 009"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 010",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_010.jpg",
+    "catalogueNumber": "Page 4 · Tile 010"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 011",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_011.jpg",
+    "catalogueNumber": "Page 4 · Tile 011"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 012",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_012.jpg",
+    "catalogueNumber": "Page 4 · Tile 012"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 013",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_013.jpg",
+    "catalogueNumber": "Page 4 · Tile 013"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 014",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_014.jpg",
+    "catalogueNumber": "Page 4 · Tile 014"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 015",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_015.jpg",
+    "catalogueNumber": "Page 4 · Tile 015"
+  },
+  {
+    "name": "Nigerian Tile — Page 4, Tile 016",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_04_Tile_016.jpg",
+    "catalogueNumber": "Page 4 · Tile 016"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_001.jpg",
+    "catalogueNumber": "Page 5 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_002.jpg",
+    "catalogueNumber": "Page 5 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_003.jpg",
+    "catalogueNumber": "Page 5 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_004.jpg",
+    "catalogueNumber": "Page 5 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_005.jpg",
+    "catalogueNumber": "Page 5 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 006",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_006.jpg",
+    "catalogueNumber": "Page 5 · Tile 006"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_007.jpg",
+    "catalogueNumber": "Page 5 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 009",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_009.jpg",
+    "catalogueNumber": "Page 5 · Tile 009"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 010",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_010.jpg",
+    "catalogueNumber": "Page 5 · Tile 010"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 011",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_011.jpg",
+    "catalogueNumber": "Page 5 · Tile 011"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 012",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_012.jpg",
+    "catalogueNumber": "Page 5 · Tile 012"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 013",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_013.jpg",
+    "catalogueNumber": "Page 5 · Tile 013"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 014",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_014.jpg",
+    "catalogueNumber": "Page 5 · Tile 014"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 015",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_015.jpg",
+    "catalogueNumber": "Page 5 · Tile 015"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 016",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_016.jpg",
+    "catalogueNumber": "Page 5 · Tile 016"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 017",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_017.jpg",
+    "catalogueNumber": "Page 5 · Tile 017"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 019",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_019.jpg",
+    "catalogueNumber": "Page 5 · Tile 019"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 026",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_026.jpg",
+    "catalogueNumber": "Page 5 · Tile 026"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 027",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_027.jpg",
+    "catalogueNumber": "Page 5 · Tile 027"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 031",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_031.jpg",
+    "catalogueNumber": "Page 5 · Tile 031"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 032",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_032.jpg",
+    "catalogueNumber": "Page 5 · Tile 032"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 034",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_034.jpg",
+    "catalogueNumber": "Page 5 · Tile 034"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 037",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_037.jpg",
+    "catalogueNumber": "Page 5 · Tile 037"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 038",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_038.jpg",
+    "catalogueNumber": "Page 5 · Tile 038"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 039",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_039.jpg",
+    "catalogueNumber": "Page 5 · Tile 039"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 044",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_044.jpg",
+    "catalogueNumber": "Page 5 · Tile 044"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 045",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_045.jpg",
+    "catalogueNumber": "Page 5 · Tile 045"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 048",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_048.jpg",
+    "catalogueNumber": "Page 5 · Tile 048"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 050",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_050.jpg",
+    "catalogueNumber": "Page 5 · Tile 050"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 051",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_051.jpg",
+    "catalogueNumber": "Page 5 · Tile 051"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 052",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_052.jpg",
+    "catalogueNumber": "Page 5 · Tile 052"
+  },
+  {
+    "name": "Nigerian Tile — Page 5, Tile 053",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_05_Tile_053.jpg",
+    "catalogueNumber": "Page 5 · Tile 053"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_001.jpg",
+    "catalogueNumber": "Page 6 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_002.jpg",
+    "catalogueNumber": "Page 6 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_003.jpg",
+    "catalogueNumber": "Page 6 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_004.jpg",
+    "catalogueNumber": "Page 6 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_005.jpg",
+    "catalogueNumber": "Page 6 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 006",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_006.jpg",
+    "catalogueNumber": "Page 6 · Tile 006"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_007.jpg",
+    "catalogueNumber": "Page 6 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 008",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_008.jpg",
+    "catalogueNumber": "Page 6 · Tile 008"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 009",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_009.jpg",
+    "catalogueNumber": "Page 6 · Tile 009"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 010",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_010.jpg",
+    "catalogueNumber": "Page 6 · Tile 010"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 011",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_011.jpg",
+    "catalogueNumber": "Page 6 · Tile 011"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 012",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_012.jpg",
+    "catalogueNumber": "Page 6 · Tile 012"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 016",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_016.jpg",
+    "catalogueNumber": "Page 6 · Tile 016"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 020",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_020.jpg",
+    "catalogueNumber": "Page 6 · Tile 020"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 021",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_021.jpg",
+    "catalogueNumber": "Page 6 · Tile 021"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 024",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_024.jpg",
+    "catalogueNumber": "Page 6 · Tile 024"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 025",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_025.jpg",
+    "catalogueNumber": "Page 6 · Tile 025"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 026",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_026.jpg",
+    "catalogueNumber": "Page 6 · Tile 026"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 027",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_027.jpg",
+    "catalogueNumber": "Page 6 · Tile 027"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 028",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_028.jpg",
+    "catalogueNumber": "Page 6 · Tile 028"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 029",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_029.jpg",
+    "catalogueNumber": "Page 6 · Tile 029"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 030",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_030.jpg",
+    "catalogueNumber": "Page 6 · Tile 030"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 033",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_033.jpg",
+    "catalogueNumber": "Page 6 · Tile 033"
+  },
+  {
+    "name": "Nigerian Tile — Page 6, Tile 035",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_06_Tile_035.jpg",
+    "catalogueNumber": "Page 6 · Tile 035"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_002.jpg",
+    "catalogueNumber": "Page 7 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_003.jpg",
+    "catalogueNumber": "Page 7 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_004.jpg",
+    "catalogueNumber": "Page 7 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_005.jpg",
+    "catalogueNumber": "Page 7 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 006",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_006.jpg",
+    "catalogueNumber": "Page 7 · Tile 006"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_007.jpg",
+    "catalogueNumber": "Page 7 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 008",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_008.jpg",
+    "catalogueNumber": "Page 7 · Tile 008"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 009",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_009.jpg",
+    "catalogueNumber": "Page 7 · Tile 009"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 010",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_010.jpg",
+    "catalogueNumber": "Page 7 · Tile 010"
+  },
+  {
+    "name": "Nigerian Tile — Page 7, Tile 011",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_07_Tile_011.jpg",
+    "catalogueNumber": "Page 7 · Tile 011"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_001.jpg",
+    "catalogueNumber": "Page 8 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_002.jpg",
+    "catalogueNumber": "Page 8 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 004",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_004.jpg",
+    "catalogueNumber": "Page 8 · Tile 004"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_005.jpg",
+    "catalogueNumber": "Page 8 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 006",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_006.jpg",
+    "catalogueNumber": "Page 8 · Tile 006"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 007",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_007.jpg",
+    "catalogueNumber": "Page 8 · Tile 007"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 009",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_009.jpg",
+    "catalogueNumber": "Page 8 · Tile 009"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 010",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_010.jpg",
+    "catalogueNumber": "Page 8 · Tile 010"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 011",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_011.jpg",
+    "catalogueNumber": "Page 8 · Tile 011"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 013",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_013.jpg",
+    "catalogueNumber": "Page 8 · Tile 013"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 014",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_014.jpg",
+    "catalogueNumber": "Page 8 · Tile 014"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 015",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_015.jpg",
+    "catalogueNumber": "Page 8 · Tile 015"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 016",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_016.jpg",
+    "catalogueNumber": "Page 8 · Tile 016"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 018",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_018.jpg",
+    "catalogueNumber": "Page 8 · Tile 018"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 019",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_019.jpg",
+    "catalogueNumber": "Page 8 · Tile 019"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 020",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_020.jpg",
+    "catalogueNumber": "Page 8 · Tile 020"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 021",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_021.jpg",
+    "catalogueNumber": "Page 8 · Tile 021"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 022",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_022.jpg",
+    "catalogueNumber": "Page 8 · Tile 022"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 023",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_023.jpg",
+    "catalogueNumber": "Page 8 · Tile 023"
+  },
+  {
+    "name": "Nigerian Tile — Page 8, Tile 024",
+    "category": "Nigerian Tiles",
+    "size": "60 × 60 cm",
+    "image": "assets/products/nigerian-tiles/60x60/Page_08_Tile_024.jpg",
+    "catalogueNumber": "Page 8 · Tile 024"
+  },
+  {
+    "name": "Silver Wave Tile",
+    "category": "Nigerian Tiles",
+    "size": "70 × 140 cm",
+    "image": "assets/products/nigerian-tiles/70x140/15_Silver_Wave_Tile_website.jpg"
+  },
+  {
+    "name": "Nigerian Tile — Page 1, Tile 001",
+    "category": "Nigerian Tiles",
+    "size": "70 × 140 cm",
+    "image": "assets/products/nigerian-tiles/70x140/Page_01_Tile_001.jpg",
+    "catalogueNumber": "Page 1 · Tile 001"
+  },
+  {
+    "name": "Nigerian Tile — Page 1, Tile 002",
+    "category": "Nigerian Tiles",
+    "size": "70 × 140 cm",
+    "image": "assets/products/nigerian-tiles/70x140/Page_01_Tile_002.jpg",
+    "catalogueNumber": "Page 1 · Tile 002"
+  },
+  {
+    "name": "Nigerian Tile — Page 1, Tile 003",
+    "category": "Nigerian Tiles",
+    "size": "70 × 140 cm",
+    "image": "assets/products/nigerian-tiles/70x140/Page_01_Tile_003.jpg",
+    "catalogueNumber": "Page 1 · Tile 003"
+  },
+  {
+    "name": "Nigerian Tile — Page 1, Tile 005",
+    "category": "Nigerian Tiles",
+    "size": "70 × 140 cm",
+    "image": "assets/products/nigerian-tiles/70x140/Page_01_Tile_005.jpg",
+    "catalogueNumber": "Page 1 · Tile 005"
+  },
+  {
+    "name": "Nigerian Tile — Page 1, Tile 008",
+    "category": "Nigerian Tiles",
+    "size": "70 × 140 cm",
+    "image": "assets/products/nigerian-tiles/70x140/Page_01_Tile_008.jpg",
+    "catalogueNumber": "Page 1 · Tile 008"
+  },
+  {
+    "name": "White Gold Vein",
+    "category": "Foreign Tiles",
+    "size": "120 × 120 cm",
+    "image": "assets/products/tiles/120x120_Tiles/03_White_Gold_Vein_website.jpg",
+    "catalogueNumber": "03"
+  },
+  {
+    "name": "White Gold Vein",
+    "category": "Foreign Tiles",
+    "size": "120 × 120 cm",
+    "image": "assets/products/tiles/120x120_Tiles/06_White_Gold_Vein_website.jpg",
+    "catalogueNumber": "06"
+  },
+  {
+    "name": "Golden Brown",
+    "category": "Foreign Tiles",
+    "size": "120 × 120 cm",
+    "image": "assets/products/tiles/120x120_Tiles/13_Golden_Brown_website.jpg",
+    "catalogueNumber": "13"
+  },
+  {
+    "name": "Pearl White Tile",
+    "category": "Foreign Tiles",
+    "size": "120 × 120 cm",
+    "image": "assets/products/tiles/120x120_Tiles/16_Pearl_White_Tile_website.jpg",
+    "catalogueNumber": "16"
+  },
+  {
+    "name": "Marfil Blue",
+    "category": "Foreign Tiles",
+    "size": "120 × 120 cm",
+    "image": "assets/products/tiles/120x120_Tiles/Marfil_Blue_website.jpg"
+  },
+  {
+    "name": "VALENCIA GRIS",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/02_VALENCIA_GRIS.jpg",
+    "catalogueNumber": "02"
+  },
+  {
+    "name": "CARRARA",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/04_CARRARA.jpg",
+    "catalogueNumber": "04"
+  },
+  {
+    "name": "Silver Flow Marble",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/04_Silver_Flow_Marble_website.jpg",
+    "catalogueNumber": "04"
+  },
+  {
+    "name": "DOLCE VITA",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/05_DOLCE_VITA.jpg",
+    "catalogueNumber": "05"
+  },
+  {
+    "name": "CALACATTA",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/06_CALACATTA.jpg",
+    "catalogueNumber": "06"
+  },
+  {
+    "name": "SAMOA BEIGE",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/07_SAMOA_BEIGE.jpg",
+    "catalogueNumber": "07"
+  },
+  {
+    "name": "ACRO IRIS",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/08_ACRO_IRIS.jpg",
+    "catalogueNumber": "08"
+  },
+  {
+    "name": "HONEY ONYX",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/09_HONEY_ONYX.jpg",
+    "catalogueNumber": "09"
+  },
+  {
+    "name": "AFYON CREMA",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/10_AFYON_CREMA.jpg",
+    "catalogueNumber": "10"
+  },
+  {
+    "name": "GREEN ONYX",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/11_GREEN_ONYX.jpg",
+    "catalogueNumber": "11"
+  },
+  {
+    "name": "CELESTILE",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/12_CELESTILE.jpg",
+    "catalogueNumber": "12"
+  },
+  {
+    "name": "CREMA MARFIL",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/13_CREMA_MARFIL.jpg",
+    "catalogueNumber": "13"
+  },
+  {
+    "name": "CRACKLE ONYX",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/14_CRACKLE_ONYX.jpg",
+    "catalogueNumber": "14"
+  },
+  {
+    "name": "GREY VENEZUELA",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/15_GREY_VENEZUELA.jpg",
+    "catalogueNumber": "15"
+  },
+  {
+    "name": "LILAC WHITE",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/16_LILAC_WHITE.jpg",
+    "catalogueNumber": "16"
+  },
+  {
+    "name": "AFYON UMBER",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/17_AFYON_UMBER.jpg",
+    "catalogueNumber": "17"
+  },
+  {
+    "name": "EARTH GREY LIGHT",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/18_EARTH_GREY_LIGHT.jpg",
+    "catalogueNumber": "18"
+  },
+  {
+    "name": "BOTTOCHINO",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/20_BOTTOCHINO.jpg",
+    "catalogueNumber": "20"
+  },
+  {
+    "name": "ANTALYA GRIS",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/21_ANTALYA_GRIS.jpg",
+    "catalogueNumber": "21"
+  },
+  {
+    "name": "ATLANTICA BEIGE",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/22_ATLANTICA_BEIGE.jpg",
+    "catalogueNumber": "22"
+  },
+  {
+    "name": "SAMOA GREY",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/23_SAMOA_GREY.jpg",
+    "catalogueNumber": "23"
+  },
+  {
+    "name": "BULLBERRY GREY",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/25_BULLBERRY_GREY.jpg",
+    "catalogueNumber": "25"
+  },
+  {
+    "name": "BURDUR PEACH",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/26_BURDUR_PEACH.jpg",
+    "catalogueNumber": "26"
+  },
+  {
+    "name": "TOBACCO IVORY",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/29_TOBACCO_IVORY.jpg",
+    "catalogueNumber": "29"
+  },
+  {
+    "name": "CLASSIC PALE OLIVE",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/31_CLASSIC_PALE_OLIVE.jpg",
+    "catalogueNumber": "31"
+  },
+  {
+    "name": "SOFIA GREY",
+    "category": "Foreign Tiles",
+    "size": "60 × 120 cm",
+    "image": "assets/products/tiles/60x120_Tiles/33_SOFIA_GREY.jpg",
+    "catalogueNumber": "33"
+  },
+  {
+    "name": "Midnight Vane",
+    "category": "Foreign Tiles",
+    "size": "80 × 160 cm",
+    "image": "assets/products/tiles/80x160_Tiles/01_Midnight_Vane_website.jpg",
+    "catalogueNumber": "01"
+  }
+]

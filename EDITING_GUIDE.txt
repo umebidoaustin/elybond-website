@@ -1,0 +1,59 @@
+ELYBOND INTERNATIONAL LIMITED — COMPLETE WEBSITE FILES
+
+This package contains the website source files and all image assets included in the current review preview. Extract this ZIP to a normal folder before editing.
+
+MAIN FILES
+- index.html: homepage and most website page text/sections.
+- permafix.html: dedicated Permafix page.
+- products.json and products-data.js: product catalogue information.
+- styles.css: colours, layout, fonts, spacing and responsive design.
+- script.js: catalogue display, filters, slideshow and interactive behaviour.
+- README.txt: existing project notes.
+
+ASSETS
+- assets/slideshow/: homepage slideshow pictures.
+- assets/products/tiles/: tile product pictures.
+- assets/products/nigerian-tiles/: Nigerian tile collection, arranged in the current size folders.
+- assets/products/granites/: granite pictures.
+- assets/products/marbles/: marble pictures.
+- assets/permafix/: Permafix promotional artwork.
+
+HOW TO REVIEW
+1. Extract the ZIP.
+2. Open Elybond_Website, then double-click index.html to view the current preview.
+3. Open the folders under assets/products to inspect individual pictures.
+
+WHAT YOU CAN SAFELY SORT
+- You can move, rename, or remove image files inside assets/products, but if you move or rename an image, the matching path/name in products.json or products-data.js may also need updating.
+- You can sort the Nigerian tile pictures into size folders. Keep a note of the exact folder and filename for each image.
+- You can remove unwanted product entries from the catalogue data file, but also remove or retain their matching image files as desired.
+
+PLEASE DO NOT DELETE THESE FILES IF YOU WANT THE WEBSITE TO KEEP WORKING
+- index.html, styles.css, script.js, products.json, products-data.js, permafix.html.
+These are website source files, not product photos. Deleting them can break pages, styling, catalogue loading or interactions.
+
+IMPORTANT
+This is the current review preview package, not a published/live website. Some features, including the advanced 3D tile visualizer, remain under development. The included images and catalogue are the current working set; review and correct them before the next website update.
+
+
+PRODUCT CATALOGUE UPDATE — 12 NOVEMBER 2026
+The current product catalogue images and order were replaced using the latest
+Products.zip supplied by Elybond. The website now contains only the product
+images supplied in that archive under assets/products/. The previous product
+image stock was removed from that folder.
+
+The catalogue data is synchronized in products.json and products-data.js.
+Do not delete either data file if you want the catalogue to load.
+The order of entries in both data files follows the order of image files in
+the supplied ZIP archive. Nigerian tile images retain their size folders.
+For Nigerian tile filenames that only identify a page and tile number, the
+website uses that page/tile reference as the display name and catalogue number.
+Some named tile, granite and marble images have no size in the supplied
+folder/file information; these remain marked "Size to be confirmed".
+
+
+OFFICIAL ELYBOND LOGO
+- assets/branding/elybond-logo.png is the website-ready transparent logo mark.
+- assets/branding/elybond-logo-source.png is the original uploaded reference image.
+- The logo is used in the main header, footer, favicon and visualizer watermark.
+- The company name is set as editable text beside the mark: ELYBOND INTERNATIONAL LIMITED.
